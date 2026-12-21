@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "nombre": "Amortiguador delantero Sachs",
+        "descripcion": "Amortiguador presurizado a gas de calidad original.",
+        "precio": 85000
+    },
+    {
+        "id": 2,
+        "nombre": "Kit pastillas de freno TRW",
+        "descripcion": "Excelente capacidad de frenado y menor desgaste del disco.",
+        "precio": 42000
+    },
+    {
+        "id": 3,
+        "nombre": "Discos de freno ventilados x2 TRW",
+        "descripcion": "Par de discos delanteros ventilados de alta durabilidad.",
+        "precio": 96500
+    },
+    {
+        "id": 4,
+        "nombre": "Filtro de aire motor",
+        "descripcion": "Protección óptima para el sistema de admisión.",
+        "precio": 18500
+    },
+    {
+        "id": 5,
+        "nombre": "Filtro de aceite blindado",
+        "descripcion": "Retiene impurezas y cuida la lubricación del motor.",
+        "precio": 14200
+    },
+    {
+        "id": 6,
+        "nombre": "Par de espirales delanteros",
+        "descripcion": "Espirales estándar reforzados para mayor estabilidad.",
+        "precio": 68000
+    },
+    {
+        "id": 7,
+        "nombre": "Buje de parrilla Lemförder",
+        "descripcion": "Repuesto de tren delantero con estándar OEM.",
+        "precio": 23500
+    },
+    {
+        "id": 8,
+        "nombre": "Rótula de suspensión TRW",
+        "descripcion": "Alta precisión en la dirección y gran resistencia.",
+        "precio": 34800
+    },
+    {
+        "id": 9,
+        "nombre": "Kit de service completo (3 filtros)",
+        "descripcion": "Incluye filtro de aire, aceite y combustible.",
+        "precio": 54900
+    }
+]

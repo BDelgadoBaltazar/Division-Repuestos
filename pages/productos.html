@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Division Repuestos</title>
+    <link rel="icon" type="favicon/png" href="../src/favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">
+                <img src="../src/Logo DR.jpg" alt="Logo">
+                <i class="fa-solid fa-car-rear"></i> Division Repuestos
+            </a>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Catálogo de Repuestos</h1>
+            <p>Encontrá amortiguadores, frenos, filtros y más para tu vehículo.</p>
+        </section>
+
+        <!-- Barra de filtros -->
+        <section>
+            <h2>Filtrar productos</h2>
+            <div>
+                <button type="button" id="btnTodos">Todos</button>
+                <button type="button" id="btnCaros">Mayor a $50.000</button>
+            </div>
+        </section>
+
+        <!-- Contenedor donde JS inyectará los productos desde la API / JSON -->
+        <section>
+            <h2>Listado disponible</h2>
+            <p id="estadoCarga">Cargando repuestos...</p>
+            <div id="contenedor-productos"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Division Repuestos. Todos los derechos reservados.</p>
+        <div>
+            <a href="https://www.instagram.com/division_repuestos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="contacto.html" aria-label="Contacto">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="../js/productos.js"></script>
+</body>
+</html>

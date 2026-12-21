@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | División Repuestos</title>
+    <link rel="icon" type="favicon/png" href="../src/favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="../src/Logo DR.jpg" alt="Logo">
+            <a href="../index.html">División Repuestos</a>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contactanos</h1>
+            <p>Pedí tu cotización indicando marca, modelo o número de pieza (OEM).</p>
+        </section>
+
+        <section>
+            <div>
+                <img src="../src/Logo DR.jpg" alt="Mostrador y repuestos de automotor en División Repuestos">
+                <div>
+                    <h2>Atención personalizada</h2>
+                    <p><strong>Dirección:</strong> Av. Mitre 1703, 9 de Julio, Provincia de Buenos Aires</p>
+                    <p><strong>Horarios:</strong> Lunes a Viernes 8:30 a 12:30 (Mañana) - 15:00 a 19:00 (Tarde)</p>
+                    <p><strong>Email:</strong> divisionrepuestos@hotmail.com</p>
+                </div>
+            </div>
+
+            <div>
+                <form id="formContacto" novalidate>
+                    <!-- Nombre y Apellido -->
+                    <div>
+                        <label for="nombre">Nombre y apellido *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez">
+                        <small id="errorNombre"></small>
+                    </div>
+
+                    <!-- Correo electrónico -->
+                    <div>
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                        <small id="errorEmail"></small>
+                    </div>
+
+                    <!-- Teléfono / WhatsApp -->
+                    <div>
+                        <label for="telefono">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 2317 123456">
+                        <small id="errorTelefono"></small>
+                    </div>
+
+                    <!-- Select (Tipo de consulta) -->
+                    <div>
+                        <label for="tipoConsulta">Tipo de consulta *</label>
+                        <select id="tipoConsulta" name="tipoConsulta">
+                            <option value="" selected>-- Selecciona una opción --</option>
+                            <option value="cotizacion">Cotización de repuesto (con n.° de pieza / OEM)</option>
+                            <option value="stock">Consulta de stock y precios</option>
+                            <option value="envio">Estado de envío</option>
+                            <option value="garantia">Garantías / Devoluciones</option>
+                            <option value="otra">Otra consulta</option>
+                        </select>
+                        <small id="errorConsulta"></small>
+                    </div>
+
+                    <!-- Radio buttons (Tipo de cliente) -->
+                    <div>
+                        <p>Tipo de cliente *</p>
+                        <input type="radio" name="tipoCliente" id="clienteParticular" value="particular">
+                        <label for="clienteParticular">Particular</label>
+
+                        <input type="radio" name="tipoCliente" id="clienteTaller" value="taller">
+                        <label for="clienteTaller">Taller mecánico</label>
+
+                        <input type="radio" name="tipoCliente" id="clienteMayorista" value="mayorista">
+                        <label for="clienteMayorista">Casa de repuestos</label>
+
+                        <small id="errorCliente"></small>
+                    </div>
+
+                    <!-- Mensaje -->
+                    <div>
+                        <label for="mensaje">Mensaje / Detalle del repuesto *</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos qué repuestos buscás (marca, modelo, año o codigo)..."></textarea>
+                        <small id="errorMensaje"></small>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div>
+                        <input type="checkbox" id="aceptoContacto" name="aceptoContacto">
+                        <label for="aceptoContacto">Acepto ser contactado para recibir la respuesta a mi consulta. *</label>
+                        <small id="errorAcepto"></small>
+                    </div>
+
+                    <!-- Botón de envío -->
+                    <div>
+                        <button type="submit">Enviar consulta</button>
+                    </div>
+
+                    <p id="mensajeExito"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 Division Repuestos. Todos los derechos reservados.</p>
+        <div>
+            <a href="https://www.instagram.com/division_repuestos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="contacto.html" aria-label="Contacto">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="../js/contacto.js"></script>
+</body>
+</html>
